@@ -1,1 +1,4 @@
-Welcome to the Urls wiki!
+Twitter data into Kafka
+
+https://acadgild.com/blog/streaming-twitter-data-using-kafka/
+
